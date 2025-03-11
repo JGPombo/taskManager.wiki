@@ -1,4 +1,4 @@
-Welcome to the taskManager wiki!
+Bienvenido a la Wiki de Task Manager!
 
  - [Introducción](Introducción)  
  - [Guía de instalación](Guía-de-instalación)  
