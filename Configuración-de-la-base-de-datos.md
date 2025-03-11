@@ -1,4 +1,4 @@
-# 📌 Configuración de la Base de Datos  
+## 📌 Configuración de la Base de Datos  
 
 Task Manager utiliza **MariaDB** como base de datos relacional para almacenar las tareas. A continuación, se detallan los pasos para configurarla correctamente.  
 
