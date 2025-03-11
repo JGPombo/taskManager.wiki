@@ -1,4 +1,5 @@
-Task Manager es una aplicación de gestión de tareas inspirada en Microsoft To Do. Permite a los usuarios añadir, editar, eliminar y marcar tareas como completadas de forma sencilla.
+Task Manager es una aplicación de gestión de tareas inspirada en Microsoft To Do. 
+Permite a los usuarios añadir, editar, eliminar y marcar tareas como completadas de forma sencilla.
 
 ✨ Características principales
 ✔️ Interfaz web con Thymeleaf.
